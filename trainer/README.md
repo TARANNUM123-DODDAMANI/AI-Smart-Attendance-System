@@ -1,29 +1,28 @@
 # AI Smart Attendance System
 
-An AI-based attendance system using Python and OpenCV face recognition.
-
-## Features
-- Face Detection
-- Face Recognition
-- Automatic Attendance Marking
-- CSV Attendance Storage
+AI-based Smart Attendance System using Face Recognition.
 
 ## Technologies Used
-- Python
-- OpenCV
-- NumPy
-- Pillow
 
-## Project Workflow
-1. Capture face images
-2. Train face recognition model
-3. Detect face using webcam
-4. Mark attendance automatically
+* Python
+* OpenCV
+* Face Recognition
+* NumPy
+* CSV
+* Machine Learning
 
-## Files
-- capture_images.py
-- train_model.py
-- main.py
+## Features
 
-## Author
+* Capture face images
+* Train face recognition model
+* Detect faces in real-time
+* Automatically mark attendance
+* Store attendance records in CSV file
+
+## Project Type
+
+Artificial Intelligence / Computer Vision Project
+
+## Developed By
+
 Tarannum Doddamani
